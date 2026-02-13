@@ -5,7 +5,7 @@ export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Methods', 'GET');
 
   // 你的腾讯文档 JSON 地址（请替换为正确的）
-  const targetUrl = 'https://docs.qq.com/sheet/DSG1NZGF0RXhWc0pj.json?tab=ss_3waav7';
+  const targetUrl = 'https://docs.qq.com/smartsheet/DSG1NZGF0RXhWc0pj.json?tab=ss_3waav7';
 
   try {
     const response = await fetch(targetUrl);
@@ -14,4 +14,5 @@ export default async function handler(req, res) {
   } catch (error) {
     res.status(500).json({ error: 'Failed to fetch data' });
   }
+
 }
